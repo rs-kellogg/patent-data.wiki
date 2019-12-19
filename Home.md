@@ -1,1 +1,1 @@
-Welcome to the patent-data wiki!
+# Patent Data Wiki
