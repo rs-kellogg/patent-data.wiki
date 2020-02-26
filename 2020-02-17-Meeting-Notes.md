@@ -7,4 +7,4 @@
 3. Pre-1976 US patent images are all on AWS S3
 
 
-![Current Status of Datasets](2020-02-17-status.jpg)
+![Patent Dataset Status](https://github.com/rs-kellogg/patent-data/blob/master/images/2020-02-17.png)
