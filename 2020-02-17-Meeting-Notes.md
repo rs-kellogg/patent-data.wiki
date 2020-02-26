@@ -5,3 +5,6 @@
 2. Will is creating PatentView database (contain metadata plus claims) for post 1976
 
 3. Pre-1976 US patent images are all on AWS S3
+
+
+![Current Status of Datasets](2020-02-17-status.jpg)
